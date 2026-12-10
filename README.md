@@ -44,7 +44,7 @@ I'm also **Co-President of UCSD's Vietnamese Student Association (2026–27)**. 
 - Worked with physical scanner integration, Django/DRF, Celery, Redis, SQL Server, Docker, Azure Blob Storage, and operational dashboards.
 
 ### 🟣 Full-Stack Software Engineering Intern — AutomatiqGPT
-**AI Workflow SaaS** · Remote · **2025 – 2026**
+**AI Workflow SaaS** · Remote · **Apr 2026 – Jun 2026**
 
 - Developed features across an AI workflow platform's frontend, APIs, and backend service layers.
 - Moved bot-description logic into a **Supabase-backed dynamic service** with caching and contributed to agentic workflow tooling.
