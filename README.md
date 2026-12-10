@@ -51,6 +51,18 @@ I'm also **Co-President of UCSD's Vietnamese Student Association (2026–27)**. 
 
 ---
 
+## 🧩 Open Source
+
+### [Taskdesk](https://github.com/taskdeskdev/taskdesk) — reminder scheduling fix
+**TypeScript · node:test** · **Dec 2026**
+
+- Found and fixed calendar bugs in Taskdesk's reminders: "in 1 month" from the 31st skipped a month, and "tomorrow" times landed an hour off or a day late on daylight saving nights.
+- Added regression tests that run each case in its own time zone (Berlin, Los Angeles, Nuuk, Santiago, UTC), and reported a separate browser/server time zone mismatch for the maintainers.
+
+**[Pull request →](https://github.com/taskdeskdev/taskdesk/pull/950)** · **[Issue #948 →](https://github.com/taskdeskdev/taskdesk/issues/948)** · **[Issue #949 →](https://github.com/taskdeskdev/taskdesk/issues/949)**
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🏈 [Fantasy Intel — Fantasy Football Analytics & Decision Support](https://github.com/hhavynn/fantasy)
