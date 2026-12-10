@@ -33,8 +33,9 @@ I'm also **Co-President of UCSD's Vietnamese Student Association (2026–27)**. 
 ### 🟠 Software Development Engineer Intern — Amazon Lab126
 **Fire TV** · Sunnyvale, CA · **Sep 2026 – Dec 2026 (Current)**
 
-- Working with the Fire TV engineering team as part of my Fall 2026 SDE internship.
-- Developing experience with software engineering in a large-scale consumer product environment; project-specific details are internal.
+- Engineered **ArgusLens**, a Python framework that automates **Perfetto** trace analysis on Fire TV, deciding whether app launch, UI scrolling, and video playback performance **regressed or only varied**, and pinpointing the cause in the trace.
+- Developed app-agnostic **Perfetto SQL latency KPIs**, validated on the test app and the production Fire TV launcher, with checks that reject incomplete traces.
+- Built a deterministic **attribution engine** that splits regression time across thread states, Binder IPC, lock contention, and GC, plus a **Strands agent on AWS Bedrock** that posts trace-backed root-cause reports to Jira.
 
 ### 🔵 Software Engineering Intern — Kyocera International
 **Manufacturing Systems / MES Traceability** · San Diego, CA · **Jun 2026 – Sep 2026**
@@ -44,7 +45,7 @@ I'm also **Co-President of UCSD's Vietnamese Student Association (2026–27)**. 
 - Worked with physical scanner integration, Django/DRF, Celery, Redis, SQL Server, Docker, Azure Blob Storage, and operational dashboards.
 
 ### 🟣 Full-Stack Software Engineering Intern — AutomatiqGPT
-**AI Workflow SaaS** · Remote · **Apr 2026 – Jun 2026**
+**AI Workflow SaaS** · San Diego, CA (Remote) · **Apr 2026 – Jun 2026**
 
 - Developed features across an AI workflow platform's frontend, APIs, and backend service layers.
 - Moved bot-description logic into a **Supabase-backed dynamic service** with caching and contributed to agentic workflow tooling.
